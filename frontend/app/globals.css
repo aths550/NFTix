@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #03000a;
+  color: #f3f4f6;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar - Cyberpunk Neon Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #03000a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b156b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9b51e0;
+}
+
+/* Premium Glassmorphism Helper Utility */
+.glass-panel {
+  background: rgba(10, 5, 20, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(0, 242, 254, 0.3);
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.15);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animated Cyberpunk Grid Background */
+.grid-bg {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(155, 81, 224, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(155, 81, 224, 0.04) 1px, transparent 1px);
+}
+
+/* Neon Text Glow Helper */
+.text-glow-cyan {
+  text-shadow: 0 0 8px rgba(0, 242, 254, 0.5);
+}
+
+.text-glow-purple {
+  text-shadow: 0 0 8px rgba(155, 81, 224, 0.5);
+}
+
+/* Premium Gradient Button */
+.btn-gradient {
+  background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+  box-shadow: 0 0 12px rgba(0, 242, 254, 0.25);
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  box-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+  transform: translateY(-1px);
+}
+
+.btn-gradient-purple {
+  background: linear-gradient(135deg, #9b51e0 0%, #ff007a 100%);
+  box-shadow: 0 0 12px rgba(155, 81, 224, 0.25);
+  transition: all 0.3s ease;
+}
+
+.btn-gradient-purple:hover {
+  box-shadow: 0 0 20px rgba(155, 81, 224, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Soulbound Attendance Badge Visual Glow */
+.badge-badge {
+  box-shadow: 0 0 20px rgba(0, 245, 160, 0.3);
+  animation: float 4s ease-in-out infinite;
+}

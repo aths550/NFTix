@@ -1,0 +1,26 @@
+{
+  "name": "nftix-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts and blockchain setup for NFTix event ticketing platform",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "verify:sepolia": "npx hardhat verify",
+    "tunnel": "ngrok http 3000",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\" \"ngrok http 3000\""
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "concurrently": "^9.2.1",
+    "hardhat": "^2.22.3",
+    "ngrok": "^5.0.0-beta.2"
+  }
+}
